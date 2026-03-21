@@ -1,0 +1,17 @@
+{
+  "name": "puppeteer-script",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "puppeteer browsers install chrome",
+    "browsers:install": "puppeteer browsers install chrome",
+    "test:demo": "tsx test-script.ts"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
